@@ -25,7 +25,7 @@ Package Managers: npm, pip
 
 ## 📫 Contact
 
-- GitHub: [@WangxbNB](https://github.com/WangxbNB)
+- GitHub: [@MinecraftYYDS](https://github.com/MinecraftYYDS)
 - Telegram: [@awa_cat](https://t.me/awa_cat)
 
 ---
